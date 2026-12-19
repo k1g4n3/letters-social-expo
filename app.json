@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Letters Social Mini",
+    "slug": "letters-social-mini",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true
+  }
+}
